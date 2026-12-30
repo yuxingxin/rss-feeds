@@ -40,7 +40,7 @@ class GlobalSettings(BaseSettings):
 
     model_config = {"env_prefix": "RSS_"}
 
-    repo_slug: str = "Olshansk/rss-feeds"
+    repo_slug: str = "yuxingxin/rss-feeds"
 
 
 def load_feed_registry() -> dict[str, FeedConfig]:

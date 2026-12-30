@@ -1,5 +1,5 @@
 import logging
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import pytz
 import requests
@@ -10,6 +10,7 @@ from utils import save_rss_feed, setup_feed_links, sort_posts_for_feed
 
 FEED_NAME = "openai_developer"
 BLOG_URL = "https://developers.openai.com/blog"
+OUT_OF_ORDER_TOLERANCE = timedelta(days=30)
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -25,29 +26,46 @@ def fetch_blog_content(url=BLOG_URL):
     return response.text
 
 
-def parse_date(date_text):
+def parse_date(date_text, *, reference_date=None, today=None):
     """Parse date text like 'Feb 26' or 'Dec 30', inferring the year.
 
-    Posts are listed newest-first. Dates without a year are assumed to be the
-    most recent occurrence that is not in the future.
+    Posts are listed newest-first. Explicit-year strings are parsed directly.
+    For dates without a year, infer the most recent occurrence not after the
+    allowed ceiling (``today``, or ``min(today, reference_date + 30 days)`` when
+    a newer card has already been parsed), so older posts never wrap forward
+    into the next year on their anniversary.
     """
-    today = datetime.now(pytz.UTC)
-    for fmt in ("%b %d", "%B %d"):
+    text = date_text.strip()
+    # Try formats that already include a year first so explicit years are never overridden
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%Y-%m-%d"):
         try:
-            # Use a dummy year to avoid Python 3.14 deprecation warning
-            parsed = datetime.strptime(date_text.strip() + " 2000", fmt + " %Y")
-            # Try current year first; if that's in the future, use previous year
-            candidate = parsed.replace(year=today.year, tzinfo=pytz.UTC)
-            if candidate > today:
-                candidate = candidate.replace(year=today.year - 1)
-            return candidate
+            return datetime.strptime(text, fmt).replace(tzinfo=pytz.UTC)
         except ValueError:
             continue
 
-    # Try formats that already include a year
-    for fmt in ("%b %d, %Y", "%B %d, %Y", "%Y-%m-%d"):
+    now = today if today is not None else datetime.now(pytz.UTC)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=pytz.UTC)
+    ceiling = now
+    if reference_date is not None:
+        ref = reference_date if reference_date.tzinfo is not None else reference_date.replace(tzinfo=pytz.UTC)
+        ceiling = min(now, ref + OUT_OF_ORDER_TOLERANCE)
+
+    for fmt in ("%b %d", "%B %d"):
         try:
-            return datetime.strptime(date_text.strip(), fmt).replace(tzinfo=pytz.UTC)
+            # Use a dummy leap year to avoid Python 3.14 deprecation warning and allow Feb 29
+            parsed = datetime.strptime(text + " 2000", fmt + " %Y")
+            year = ceiling.year
+            while True:
+                try:
+                    candidate = datetime(year, parsed.month, parsed.day, tzinfo=pytz.UTC)
+                except ValueError:
+                    # Skip non-leap years for Feb 29
+                    year -= 1
+                    continue
+                if candidate <= ceiling:
+                    return candidate
+                year -= 1
         except ValueError:
             continue
 
@@ -55,11 +73,12 @@ def parse_date(date_text):
     return None
 
 
-def parse_blog_html(html_content):
+def parse_blog_html(html_content, *, today=None):
     """Parse the blog HTML content and extract post information."""
     soup = BeautifulSoup(html_content, "html.parser")
     posts = []
     seen_links = set()
+    reference_date = None
 
     # Blog cards use class "resource-item" and link to /blog/<slug>
     cards = soup.select('a.resource-item[href*="/blog/"]')
@@ -83,7 +102,13 @@ def parse_blog_html(html_content):
 
         # Date: first div with class text-secondary (contains "Feb 26" etc.)
         date_elem = card.select_one("div.text-secondary")
-        date = parse_date(date_elem.get_text(strip=True)) if date_elem else None
+        date = (
+            parse_date(date_elem.get_text(strip=True), reference_date=reference_date, today=today)
+            if date_elem
+            else None
+        )
+        if date is not None:
+            reference_date = date if reference_date is None else min(reference_date, date)
 
         # Description: p with class line-clamp-3
         desc_elem = card.select_one("p.line-clamp-3")
