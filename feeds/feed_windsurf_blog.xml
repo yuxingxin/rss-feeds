@@ -4,11 +4,11 @@
     <title>Devin Blog (formerly Windsurf)</title>
     <link>https://devin.ai/blog</link>
     <description>Read about the latest announcements from Windsurf</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_windsurf_blog.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_windsurf_blog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:04:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:48 +0000</lastBuildDate>
     <item>
       <title>Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin</title>
       <link>https://devin.ai/blog/claude-opus-5-6-sonnet-5-6</link>

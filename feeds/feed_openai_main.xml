@@ -4,20 +4,11 @@
     <title>OpenAI — All News and Developer Blog</title>
     <link>https://openai.com/news/</link>
     <description>All OpenAI News categories, including product, research, engineering, safety, and developer posts.</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_main.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_openai_main.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:07:24 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI for Developers in 2025</title>
-      <link>https://developers.openai.com/blog/openai-for-developers-2025</link>
-      <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/openai-for-developers-2025</guid>
-      <category>Developer</category>
-      <category>General</category>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 13:49:25 +0000</lastBuildDate>
     <item>
       <title>How to make your 3D worlds sound better</title>
       <link>https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</link>
@@ -65,15 +56,6 @@
       <description>&lt;p&gt;OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/opening-an-openai-office-in-canada</guid>
       <category>Company</category>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Updates for developers building with voice</title>
-      <link>https://developers.openai.com/blog/updates-audio-models</link>
-      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
-      <category>Developer</category>
-      <category>Audio</category>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -584,15 +566,6 @@
       <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
       <description>&lt;p&gt;ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What makes a great ChatGPT app</title>
-      <link>https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</link>
-      <description>How to build capabilities that make conversations better.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</guid>
-      <category>Developer</category>
-      <category>Apps SDK</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1424,15 +1397,6 @@
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Using Codex for education at Dagster Labs</title>
-      <link>https://developers.openai.com/blog/codex-for-documentation-dagster</link>
-      <description>Learn how Dagster uses Codex in their open-source projects to accelerate documentation, translate content across mediums, and even measure how complete their docs are.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/codex-for-documentation-dagster</guid>
-      <category>Developer</category>
-      <category>Codex</category>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Greptile takes bug detection beyond code review with GPT-6 Astra</title>
       <link>https://openai.com/index/greptile-code-review-codex-astra</link>
       <description>&lt;p&gt;How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.&lt;/p&gt;</description>
@@ -1766,15 +1730,6 @@
       <guid isPermaLink="false">https://openai.com/index/higgsfield-longer-videos-voice</guid>
       <category>Startup</category>
       <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Codex ran OpenAI DevDay 2025</title>
-      <link>https://developers.openai.com/blog/codex-at-devday</link>
-      <description>Learn how Codex helped us build experiences, demos, products, and more</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/codex-at-devday</guid>
-      <category>Developer</category>
-      <category>Codex</category>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sophos cuts threat investigation time by 96% with OpenAI Daybreak</title>
@@ -2147,15 +2102,6 @@
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Why we built the Responses API</title>
-      <link>https://developers.openai.com/blog/responses-api</link>
-      <description>How the Responses API unlocks persistent reasoning, hosted tools, and multimodal workflows for GPT-5.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/responses-api</guid>
-      <category>Developer</category>
-      <category>API</category>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Higgsfield AI ships new video features in a day with GPT-6 Astra</title>
       <link>https://openai.com/index/higgsfield-from-prompt-to-production-with-astra</link>
       <description>&lt;p&gt;With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.&lt;/p&gt;</description>
@@ -2282,15 +2228,6 @@
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Developer notes on the Realtime API</title>
-      <link>https://developers.openai.com/blog/realtime-api</link>
-      <description>Details worth noticing in recent realtime speech-to-speech updates</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/realtime-api</guid>
-      <category>Developer</category>
-      <category>Audio</category>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Cognition helps Devin test its own work with GPT‑6 Astra</title>
       <link>https://openai.com/index/cognition-devin-testing-with-astra</link>
       <description>&lt;p&gt;GPT‑6 Astra improves Devin’s ability to test software and show that it works, with the goal of helping engineers review less code and ship more.&lt;/p&gt;</description>
@@ -2312,15 +2249,6 @@
       <guid isPermaLink="false">https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra</guid>
       <category>Developer</category>
       <category>Codex</category>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hello, world!</title>
-      <link>https://developers.openai.com/blog/intro</link>
-      <description>Introducing our developer blog</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/intro</guid>
-      <category>Developer</category>
-      <category>General</category>
       <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5773,6 +5701,15 @@
       <pubDate>Fri, 02 Jan 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>OpenAI for Developers in 2025</title>
+      <link>https://developers.openai.com/blog/openai-for-developers-2025</link>
+      <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/openai-for-developers-2025</guid>
+      <category>Developer</category>
+      <category>General</category>
+      <pubDate>Tue, 30 Dec 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>One in a million: celebrating the customers shaping AI’s future</title>
       <link>https://openai.com/index/one-in-a-million-customers</link>
       <description>&lt;p&gt;More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.&lt;/p&gt;</description>
@@ -5785,6 +5722,15 @@
       <description>&lt;p&gt;OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’s defenses as AI becomes more agentic.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/hardening-atlas-against-prompt-injection</guid>
       <category>Security</category>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Updates for developers building with voice</title>
+      <link>https://developers.openai.com/blog/updates-audio-models</link>
+      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
+      <category>Developer</category>
+      <category>Audio</category>
       <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6148,6 +6094,15 @@
       <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>What makes a great ChatGPT app</title>
+      <link>https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</link>
+      <description>How to build capabilities that make conversations better.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/what-makes-a-great-chatgpt-app</guid>
+      <category>Developer</category>
+      <category>Apps SDK</category>
+      <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain</title>
       <link>https://openai.com/index/openai-and-foxconn-collaborate</link>
       <description>&lt;p&gt;OpenAI and Foxconn are collaborating to design and manufacture next-generation AI infrastructure hardware in the U.S. The partnership will develop multiple generations of data-center systems, strengthen U.S. supply chains, and build key components domestically to accelerate advanced AI infrastructure.&lt;/p&gt;</description>
@@ -6501,6 +6456,15 @@
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Using Codex for education at Dagster Labs</title>
+      <link>https://developers.openai.com/blog/codex-for-documentation-dagster</link>
+      <description>Learn how Dagster uses Codex in their open-source projects to accelerate documentation, translate content across mediums, and even measure how complete their docs are.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/codex-for-documentation-dagster</guid>
+      <category>Developer</category>
+      <category>Codex</category>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>OpenAI acquires Software Applications Incorporated, maker of Sky</title>
       <link>https://openai.com/index/openai-acquires-software-applications-incorporated</link>
       <description>&lt;p&gt;OpenAI has acquired Software Applications Incorporated, maker of Sky—a natural language interface for Mac that brings AI directly into your desktop experience. Together, we’re integrating Sky’s deep macOS capabilities into ChatGPT to make AI more intuitive, contextual, and action-oriented.&lt;/p&gt;</description>
@@ -6599,6 +6563,15 @@
       <link>https://openai.com/index/hygh</link>
       <description>&lt;p&gt;HYGH speeds up software development and campaign delivery with ChatGPT Business, cutting turnaround times, scaling output, and driving revenue growth.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/hygh</guid>
+      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Codex ran OpenAI DevDay 2025</title>
+      <link>https://developers.openai.com/blog/codex-at-devday</link>
+      <description>Learn how Codex helped us build experiences, demos, products, and more</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/codex-at-devday</guid>
+      <category>Developer</category>
+      <category>Codex</category>
       <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6916,6 +6889,15 @@
       <pubDate>Mon, 22 Sep 2025 08:45:00 +0000</pubDate>
     </item>
     <item>
+      <title>Why we built the Responses API</title>
+      <link>https://developers.openai.com/blog/responses-api</link>
+      <description>How the Responses API unlocks persistent reasoning, hosted tools, and multimodal workflows for GPT-5.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/responses-api</guid>
+      <category>Developer</category>
+      <category>API</category>
+      <pubDate>Mon, 22 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Detecting and reducing scheming in AI models</title>
       <link>https://openai.com/index/detecting-and-reducing-scheming-in-ai-models</link>
       <description>&lt;p&gt;Apollo Research and OpenAI developed evaluations for hidden misalignment (“scheming”) and found behaviors consistent with scheming in controlled tests across frontier models. The team shared concrete examples and stress tests of an early method to reduce scheming. &lt;/p&gt;</description>
@@ -6980,6 +6962,15 @@
       <pubDate>Fri, 12 Sep 2025 12:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Developer notes on the Realtime API</title>
+      <link>https://developers.openai.com/blog/realtime-api</link>
+      <description>Details worth noticing in recent realtime speech-to-speech updates</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/realtime-api</guid>
+      <category>Developer</category>
+      <category>Audio</category>
+      <pubDate>Fri, 12 Sep 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Statement on OpenAI’s Nonprofit and PBC</title>
       <link>https://openai.com/index/statement-on-openai-nonprofit-and-pbc</link>
       <description>&lt;p&gt;OpenAI reaffirms its nonprofit leadership with a new structure granting equity in its PBC, enabling over $100B in resources to advance safe, beneficial AI for humanity.&lt;/p&gt;</description>
@@ -6994,6 +6985,15 @@
       <guid isPermaLink="false">https://openai.com/index/joint-statement-from-openai-and-microsoft</guid>
       <category>Company</category>
       <pubDate>Thu, 11 Sep 2025 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hello, world!</title>
+      <link>https://developers.openai.com/blog/intro</link>
+      <description>Introducing our developer blog</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/intro</guid>
+      <category>Developer</category>
+      <category>General</category>
+      <pubDate>Thu, 11 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>SafetyKit scales risk agents with OpenAI’s most capable models</title>

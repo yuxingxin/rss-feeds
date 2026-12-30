@@ -4,11 +4,11 @@
     <title>Goodfire - Research</title>
     <link>https://www.goodfire.ai/research</link>
     <description>Research updates from Goodfire</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_goodfire.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_goodfire.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:49:21 +0000</lastBuildDate>
     <item>
       <title>Neuron-Based Attention Might Just Work</title>
       <link>https://www.goodfire.com/research/neuron-based-attention-might-just-work</link>

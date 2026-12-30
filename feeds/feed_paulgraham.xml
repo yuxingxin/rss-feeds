@@ -4,11 +4,11 @@
     <title>Paul Graham Essays</title>
     <link>https://paulgraham.com/articles.html</link>
     <description>Paul Graham's Essays and Writings</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_paulgraham.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_paulgraham.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 04 Oct 2026 23:04:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:33 +0000</lastBuildDate>
     <item>
       <title>Making Startups Powerful</title>
       <link>https://paulgraham.com/powerful.html</link>

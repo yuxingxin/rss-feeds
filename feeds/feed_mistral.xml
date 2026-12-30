@@ -4,11 +4,11 @@
     <title>Mistral AI News</title>
     <link>https://mistral.ai/news</link>
     <description>News, research, and product updates from Mistral AI</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_mistral.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:03:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:49:23 +0000</lastBuildDate>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
       <link>https://mistral.ai/news/mistral-discovery</link>

@@ -4,11 +4,11 @@
     <title>Vitalik Buterin's website</title>
     <link>https://vitalik.eth.limo/</link>
     <description>Posts from Vitalik Buterin</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_vitalik.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_vitalik.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:58:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:36 +0000</lastBuildDate>
     <item>
       <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
       <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>

@@ -4,11 +4,11 @@
     <title>Windsurf Changelog</title>
     <link>https://docs.devin.ai/desktop/changelog</link>
     <description>Latest version updates from Windsurf</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_windsurf_changelog.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_windsurf_changelog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:04:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:48 +0000</lastBuildDate>
     <item>
       <title>Windsurf 3.18.13</title>
       <link>https://docs.devin.ai/desktop/changelog#v3-18-13</link>

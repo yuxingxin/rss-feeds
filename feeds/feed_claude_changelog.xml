@@ -4,11 +4,11 @@
     <title>Claude Changelog</title>
     <link>https://claude.com/changelog</link>
     <description>New features and improvements across Claude.</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude_changelog.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_claude_changelog.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:48:46 +0000</lastBuildDate>
     <item>
       <title>Projects can now message each other</title>
       <link>https://claude.com/changelog/projects-can-message-each-other</link>

@@ -4,11 +4,11 @@
     <title>Transluce - Research</title>
     <link>https://transluce.org/research</link>
     <description>Research updates from Transluce</description>
-    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_transluce.xml" rel="self"/>
+    <atom:link href="https://raw.githubusercontent.com/yuxingxin/rss-feeds/main/feeds/feed_transluce.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:50:34 +0000</lastBuildDate>
     <item>
       <title>Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents</title>
       <link>https://transluce.org/investigations/department-of-labor-compromise</link>
